@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Ideas & open questions
+    url: https://github.com/hugoprudente/punkrecords-next/discussions/categories/ideas
+    about: Brainstorm features, share rough ideas, or discuss direction before opening a formal issue.
+  - name: ❓ Q&A
+    url: https://github.com/hugoprudente/punkrecords-next/discussions/categories/q-a
+    about: Ask how something works or get help using punkrecords (not for bugs—use Bug Report).

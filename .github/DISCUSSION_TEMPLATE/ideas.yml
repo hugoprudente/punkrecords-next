@@ -1,0 +1,24 @@
+# Filename must match your Discussions category slug. Default GitHub category "Ideas" → ideas
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use **Ideas** for early-stage suggestions, “what if…”, and community brainstorming. When an idea is ready to implement or needs a clear owner, open a [**Feature request**](https://github.com/hugoprudente/punkrecords-next/issues/new?template=feature_request.yml) issue instead.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like punkrecords to do? Keep it friendly and specific enough that others can react.
+      placeholder: "Example: Filter the deck list by format legality and show violations inline."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Why it matters (optional)
+      description: Who benefits, or what workflow does this improve?
+    validations:
+      required: false

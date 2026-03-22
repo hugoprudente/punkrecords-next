@@ -1,0 +1,23 @@
+# Filename must match your Q&A category slug. Default is often "q-a" (check repo Settings → Discussions)
+title: "[Question] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask **how to use** punkrecords or clarify behavior. **Bugs** belong in [Bug reports](https://github.com/hugoprudente/punkrecords-next/issues/new?template=bug_report.yml). **Feature ideas** belong in [Ideas](https://github.com/hugoprudente/punkrecords-next/discussions/categories/ideas) or a [Feature request](https://github.com/hugoprudente/punkrecords-next/issues/new?template=feature_request.yml).
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to do, and where are you stuck?
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you’ve tried (optional)
+      description: Links, screenshots, or steps already attempted.
+    validations:
+      required: false

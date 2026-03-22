@@ -1,0 +1,72 @@
+name: Bug report
+description: Something is wrong or broken on punkrecords
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **punkrecords**. The more detail you add, the faster we can reproduce and fix it.
+
+        **Website:** [punkrecords.info](https://punkrecords.info)
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences describing the problem.
+      placeholder: "Example: Deck builder export fails when the list contains more than 60 cards."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps from a fresh page load to seeing the bug.
+      placeholder: |
+        1. Go to …
+        2. Click …
+        3. Enter …
+        4. See error / wrong behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, OS, and approximate date/time if relevant.
+      placeholder: |
+        - Browser + version (e.g. Firefox 123, Safari 17)
+        - OS (e.g. macOS 14, Windows 11, Android 14)
+        - Device (desktop / phone / tablet)
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recording
+      description: Drag images or paste links. Redact personal data.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
+        - label: This is a bug in the product (not a support question—use Discussions Q&A for how-to)
+          required: false
